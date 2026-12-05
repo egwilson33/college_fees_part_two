@@ -1,5 +1,8 @@
 # college_fees_part_two
 
+
+***Note, for replicating this data, the file paths I have in the notebook are the only ones that work on my VS code, I couldn't figure out why the shortened ones wouldn't work. Even when I follow along in class I have to replace the file path with the full one starting with the user***
+
 Hed: College students increasingly foot the sports bill in new NCAA era
 Dek: Based on an analysis of public Division I universities’ finances, student fees have gone up by an average of 19.11%. 
 By: Emily Wilson
